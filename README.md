@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:thealexwise@gmail.com"><img src="https://img.shields.io/badge/Email-thealexwise%40gmail.com-003B00?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"/></a>
-  <a href="https://t.me/thealexwise"><img src="https://img.shields.io/badge/Telegram-@thealexwise-003B00?style=for-the-badge&logo=telegram&logoColor=00FF41" alt="Telegram"/></a>
-  <img src="https://komarev.com/ghpvc/?username=AutomaticWorkers&color=003B00&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="mailto:thealexwise@gmail.com"><img src="https://img.shields.io/badge/Email-thealexwise%40gmail.com-003B00?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000" alt="Email"/></a>
+  <a href="https://t.me/thealexwise"><img src="https://img.shields.io/badge/Telegram-@thealexwise-003B00?style=for-the-badge&logo=telegram&logoColor=00FF41&labelColor=000000" alt="Telegram"/></a>
+  <img src="https://komarev.com/ghpvc/?username=AutomaticWorkers&color=003B00&labelColor=000000&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ### `> whoami`
