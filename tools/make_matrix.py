@@ -68,7 +68,7 @@ def header():
 </g>
 <text class="t" x="{w/2 - 22}" y="192" font-size="20" fill-opacity=".9">AI Engineer · IT Project Manager · Dubai</text>
 {uae_flag(w/2 + 218, 177)}
-<text class="t" x="{w/2}" y="232" font-size="15" fill-opacity=".75">&gt; wake up, recruiter... the matrix has you<tspan class="blink">_</tspan></text>
+<text class="t" x="{w/2}" y="232" font-size="15" fill-opacity=".75">&gt; THE AI HAS YOU<tspan class="blink">_</tspan></text>
 </svg>'''
 
 
